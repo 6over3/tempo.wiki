@@ -112,6 +112,8 @@ service Greeter {
 }
 ```
 
+For more information on writing 'bops' you can find documentation [here](https://github.com/betwixt-labs/bebop/wiki/Writing-Bops:-The-Bebop-Schema-Language)
+
 Now, just run `yarn bebopc` and it will generate all the shared code into `index.ts`. A `watch` feature is in development for `bebopc` so as you make changes to the schema code will be regenerated; for now you'll need to regenerate when you're done editing or use another mechanism to trigger `bebopc`
 
 ## Implementing a Service
