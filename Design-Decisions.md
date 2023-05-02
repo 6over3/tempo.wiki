@@ -15,7 +15,7 @@ Code generation, especially in the JavaScript ecosystem, often gets a bad rap. I
 
 Ultimately, whether you write a TypeScript interface or a struct in your Bebop schema, you're doing the same thing – defining the structure of data. The question we ask ourselves in this situation is: how portable and accurate are those definitions?
 
-In the case of something like tRPC, where interfaces (object literals) are the norm, you get _some_ type guarantees during development, but you won't receive any type checking or guarantees during runtime. This is to be expected due to the dynamic nature of JavaScript and JSON; a call to 'JSON.parse' is naive and can't validate the data it's parsing. Your code must assume (hopefully with caution) that the object returned matches the structure of data you defined elsewhere.
+In the case of something like tRPC, where interfaces (object literals) are the norm, you get _some_ type guarantees during development, but you won't receive any type checking or guarantees during runtime. This is to be expected due to the dynamic nature of JavaScript and JSON; a call to `JSON.parse` is naive and can't validate the data it's parsing. Your code must assume (hopefully with caution) that the object returned matches the structure of data you defined elsewhere.
 
 This yields another issue – in many JavaScript runtimes, certain types (such as Map, Set, etc.) are not natively serializable by `JSON.stringify`. As a result, data must be transformed to even be sent on the wire. This means the data will deviate from its definition (even if only temporarily) and introduces further complexity and considerations into the manually written deserialization step of an RPC, potentially leading to hard-to-diagnose bugs of varying severity.
 
