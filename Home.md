@@ -14,13 +14,13 @@ Learn about the motivations and design choices behind Tempo, including:
 Find language-specific and platform-specific getting started guides below:
 
 ### Typescript
-- [Getting started with Tempo in TypeScript](Link_to_typescript_guide)
-- [Using Tempo with Cloudflare Workers](Link_to_cloudflare_workers_guide)
-- [Using Tempo with Node HTTP](Link_to_node_http_guide)
+- [Getting started with Tempo in TypeScript](https://github.com/betwixt-labs/tempo/wiki/Getting-Started:-Typescript#getting-started-typescript)
+- [Using Tempo with Cloudflare Workers](https://github.com/betwixt-labs/tempo/wiki/Getting-Started:-Typescript#using-tempo-with-cloudflare-workers)
+- [Using Tempo with Node HTTP](https://github.com/betwixt-labs/tempo/wiki/Getting-Started:-Typescript#using-tempo-with-node-http)
 
 ### More languages and platforms coming soon...
 
 ## 📢&nbsp; Community Discussions and RFCs
 
 We're actively seeking feedback and improvements on certain abstractions and APIs. Join the discussion and contribute to the future of Tempo:
-- [Tempo RFCs and Community Discussions](Link_to_community_discussion_RFC)
+- [Tempo RFCs and Community Discussions](https://github.com/betwixt-labs/tempo/discussions/categories/rfc-ideas)
