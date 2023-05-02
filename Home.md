@@ -5,9 +5,9 @@ Welcome to the Tempo Wiki! This is your one-stop destination for learning about 
 ## 🎨&nbsp; Design Decisions
 
 Learn about the motivations and design choices behind Tempo, including:
-- [Why we created Tempo](Link_to_article)
-- [Schema code generation and its benefits](Link_to_article)
-- [More design-related articles...](Link_to_design_articles)
+- [Why We Created Tempo](https://github.com/betwixt-labs/tempo/wiki/Design-Decisions#why-we-created-tempo)
+- [Schemas & Code Generation vs. the World](https://github.com/betwixt-labs/tempo/wiki/Design-Decisions#why-we-created-tempo)
+- [More design-related articles...](https://github.com/betwixt-labs/tempo/wiki/Design-Decisions)
 
 ## 🚀&nbsp; Getting Started Guides
 
