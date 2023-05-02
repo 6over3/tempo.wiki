@@ -26,12 +26,14 @@ In contrast, Tempo, by utilizing Bebop's code generation and runtimes, avoids th
 All of this is to say that any significantly complex application will eventually need some sort of code generation, and when it does, Tempo and, by extension, Bebop will be there to provide the DX you deserve. 🚀
 
 
+# The Right Abstraction
 
+If you haven't read it already, we highly recommend reading ["The Wrong Abstraction"](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction) by Sandi Metz.
 
-
-
-
-
+To achieve the right abstraction, both for Tempo and RPC as a whole, we're not committed to any particular design prior to 1.0; breaking changes should be expected. The goals of Tempo's abstraction are:
+- To be consistent across languages. If you've ever implemented Tempo on the server-side in TypeScript, it should be just as straightforward in C#.
+- To avoid ambiguity. Names for types should be clear. Implementing extended functionality such as authorization should be obvious. Adding support for new backends should be consistently painless.
+- To ensure most of a user's time is spent on building the services for their API, rather than wrestling with complex configurations or unnecessary overhead. 🎯
 
 
 
