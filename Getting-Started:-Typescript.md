@@ -226,9 +226,7 @@ const router = new TempoRouter<any>(
 const server = createServer(
   // feed incoming messages into the router
   async (req: IncomingMessage, res: ServerResponse) => {
-    // the router handles the request, returns a 'ServerResponse'
-    // and we the 'copyTo' method to set and write the response to the original res instance
-    (await router.handle(req, {})).copyTo(res).end();
+    await router.process(req, res, {}));
   }
 );
 server.listen(3000);
