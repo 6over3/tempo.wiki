@@ -146,45 +146,8 @@ export {
 
 ## Using Tempo with Cloudflare Workers
 
-First, install the Tempo router for Cloudflare Workers into your worker project
-```shell
-yarn add @tempojs/cloudflare-worker-router
-```
+Check out the official template [here](https://github.com/betwixt-labs/template-worker-tempo).
 
-Next, inside your `index.ts` (or wherever your fetch handler resides) do the following steps:
-
-1. Import your services 
-```typescript
-import * as Services from './services';
-```
-2. Add this line after your import call
-```typescript
-typeof Services;
-```
-
-**This is a temporary workaround to decorators not being triggered unless there is a reference made to them**
-
-Now you're ready to create the router:
-```typescript
-// creates a logger that will be used by Tempo
-// can be anything that implements `TempoLogger`, `ConsoleLogger` is just built in.
-const logger = new ConsoleLogger('worker', TempoLogLevel.Debug);
-// initialize the service registry. this class is generated for you.
-const registry = new TempoServiceRegistry(logger);
-// create a new router
-// `Env` refers to our environment objects type; in workers this is where things like KV are bound
-const router = new TempoRouter<Env>(
-	logger,
-	registry
-);
-
-export default {
-        // feed all incoming client request into the router
-	async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
-		return await router.handle(request, env);
-	},
-};
-```
 
 ## Using Tempo with Node HTTP
 
