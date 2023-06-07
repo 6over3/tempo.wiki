@@ -60,7 +60,7 @@ yarn add @tempojs/client @tempojs/server
 
 If your client and server code lives in the same project, you can install Tempo into it.
 
-It is also recommended that you install the VSCode extension for Bebop. You can get it [here](https://marketplace.visualstudio.com/items?itemName=rainway.vscode-bebop).
+It is also recommended that you install the VSCode extension for Bebop. You can get it [here](https://marketplace.visualstudio.com/items?itemName=betwixt.bebop-lang).
 
 Next, create a 'bebop.json' file in the same directory as your 'package.json' and configure it in accordance with your project:
 
